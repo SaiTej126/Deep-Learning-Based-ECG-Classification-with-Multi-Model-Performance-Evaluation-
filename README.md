@@ -1,4 +1,5 @@
 🫀 Deep Learning Based ECG Classification with Multi-Model Performance Evaluation
+
 📘 Project Overview
 
 This project focuses on the automatic classification of heart arrhythmias using ECG (Electrocardiogram) signals. The system leverages both Machine Learning and Deep Learning models to accurately classify heartbeat types from the MIT-BIH Arrhythmia Dataset, reducing manual diagnostic effort and improving accuracy in clinical screening.
@@ -44,6 +45,7 @@ This project focuses on the automatic classification of heart arrhythmias using 
    b. Visualizations: Confusion Matrix, Class-wise Distribution, and Heatmaps.
 
 🧩 Model Architectures
+
 🔹 1-D CNN Model
 
    a. Conv1D layers: (64 filters, kernel sizes 6, 3, 3)
@@ -65,11 +67,14 @@ This project focuses on the automatic classification of heart arrhythmias using 
    d. Captures both forward and backward temporal patterns
 
 📊 Results
-Model	Accuracy	Precision	Recall	F1-Score
-Logistic Regression	~93%	Balanced	Balanced	–
-Random Forest	97.7%	High	High	Strong baseline
-CNN	~95%	Best precision	Stable	–
-Bi-LSTM	~94–95%	Strong recall	Excellent for rare arrhythmias	–
+
+| Model              | Accuracy | Precision | Recall  | F1-Score |
+|--------------------|-----------|------------|----------|-----------|
+| Random Forest      | **0.977206** | 0.909827 | 0.873751 | 0.890928 |
+| CNN                | 0.971222 | 0.844697 | 0.903695 | 0.870994 |
+| Bi-LSTM            | 0.943800 | 0.746600 | **0.911900** | 0.807400 |
+| Decision Tree      | 0.929929 | 0.708143 | 0.836828 | 0.760307 |
+
 
 Key Insights
 
